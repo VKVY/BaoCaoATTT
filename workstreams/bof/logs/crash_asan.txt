@@ -1,0 +1,49 @@
+=================================================================
+==4066==ERROR: AddressSanitizer: stack-buffer-overflow on address 0x7f5318c00040 at pc 0x561b0fe03464 bp 0x7ffc24cd3830 sp 0x7ffc24cd3820
+WRITE of size 1 at 0x7f5318c00040 thread T0
+    #0 0x561b0fe03463 in main src/bof_vulnerable.c:24
+    #1 0x7f531ac461c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #2 0x7f531ac4628a in __libc_start_main_impl ../csu/libc-start.c:360
+    #3 0x561b0fe031e4 in _start (/mnt/c/BaoCaoATTT/workstreams/bof/bof_vulnerable_asan+0x11e4) (BuildId: c9ecd07d563e99361a967434b6a3785ccb11b967)
+
+Address 0x7f5318c00040 is located in stack of thread T0 at offset 64 in frame
+    #0 0x561b0fe032b8 in main src/bof_vulnerable.c:10
+
+  This frame has 1 object(s):
+    [32, 64) 'feedback' (line 11) <== Memory access at offset 64 overflows this variable
+HINT: this may be a false positive if your program uses some custom stack unwind mechanism, swapcontext or vfork
+      (longjmp and C++ exceptions *are* supported)
+SUMMARY: AddressSanitizer: stack-buffer-overflow src/bof_vulnerable.c:24 in main
+Shadow bytes around the buggy address:
+  0x7f5318bffd80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x7f5318bffe00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x7f5318bffe80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x7f5318bfff00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x7f5318bfff80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+=>0x7f5318c00000: f1 f1 f1 f1 00 00 00 00[f3]f3 f3 f3 00 00 00 00
+  0x7f5318c00080: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x7f5318c00100: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x7f5318c00180: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x7f5318c00200: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x7f5318c00280: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==4066==ABORTING
+exit_code=1

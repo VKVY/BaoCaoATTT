@@ -1,0 +1,2 @@
+Log entry: 0x2 (nil) (nil)
+exit_code=0

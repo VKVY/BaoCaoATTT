@@ -1,0 +1,2 @@
+Log entry: hello-lab
+exit_code=0

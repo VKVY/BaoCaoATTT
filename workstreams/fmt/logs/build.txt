@@ -1,0 +1,7 @@
+rm -f fmt_vulnerable fmt_patched
+cc -O0 -g -Wall -Wextra -Wformat -Wformat-security -o fmt_vulnerable src/fmt_vulnerable.c
+src/fmt_vulnerable.c: In function ‘main’:
+src/fmt_vulnerable.c:17:5: warning: format not a string literal and no format arguments [-Wformat-security]
+   17 |     printf(user_input);
+      |     ^~~~~~
+cc -O0 -g -Wall -Wextra -Wformat -Wformat-security -o fmt_patched src/fmt_patched.c

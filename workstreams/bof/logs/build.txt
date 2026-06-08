@@ -1,0 +1,5 @@
+rm -f bof_vulnerable bof_patched bof_vulnerable_asan bof_patched_asan
+cc -O0 -g -Wall -Wextra -o bof_vulnerable src/bof_vulnerable.c
+cc -O0 -g -Wall -Wextra -o bof_patched src/bof_patched.c
+cc -O0 -g -fsanitize=address -fno-omit-frame-pointer -Wall -Wextra -o bof_vulnerable_asan src/bof_vulnerable.c
+cc -O0 -g -fsanitize=address -fno-omit-frame-pointer -Wall -Wextra -o bof_patched_asan src/bof_patched.c

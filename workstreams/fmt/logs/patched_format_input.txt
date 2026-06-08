@@ -1,0 +1,2 @@
+Log entry: %p %p %p
+exit_code=0
