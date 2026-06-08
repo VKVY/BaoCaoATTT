@@ -66,12 +66,3 @@ logs/patched_long_input.txt
 ```
 
 Kết quả mong đợi: chương trình không crash, in thông báo đã cắt ngắn feedback an toàn và thoát với `exit_code=0`.
-
-## 7. Ghi chú ảnh cần chụp
-
-> [SCREENSHOT TODO - BOF-01] Chụp màn hình source code vùng có lỗi buffer overflow.
-> [SCREENSHOT TODO - BOF-02] Chụp màn hình AI/Codex chỉ ra dòng code nguy hiểm.
-> [SCREENSHOT TODO - BOF-03] Chụp màn hình build chương trình thành công.
-> [SCREENSHOT TODO - BOF-04] Chụp màn hình chạy input bình thường.
-> [SCREENSHOT TODO - BOF-05] Chụp màn hình chạy input gây crash/ASAN report.
-> [SCREENSHOT TODO - BOF-06] Chụp màn hình phiên bản code đã sửa và test lại thành công.

@@ -86,12 +86,3 @@ logs/patched_format_input.txt
 ```
 
 Kết quả mong đợi: chương trình in nguyên văn `%p %p %p` và thoát với `exit_code=0`.
-
-## 8. Ghi chú ảnh cần chụp
-
-> [SCREENSHOT TODO - FMT-01] Chụp màn hình source code vùng có lỗi format string.
-> [SCREENSHOT TODO - FMT-02] Chụp màn hình AI/Codex chỉ ra dòng code nguy hiểm.
-> [SCREENSHOT TODO - FMT-03] Chụp màn hình build chương trình với warning format-security.
-> [SCREENSHOT TODO - FMT-04] Chụp màn hình chạy input bình thường.
-> [SCREENSHOT TODO - FMT-05] Chụp màn hình chạy input chứa `%p %p %p` hoặc testcase tương đương trong lab.
-> [SCREENSHOT TODO - FMT-06] Chụp màn hình phiên bản code đã sửa bằng `printf("%s", user_input)` và test lại thành công.

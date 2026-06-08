@@ -43,4 +43,3 @@ printf("%s", user_input);
 - [x] Input bình thường chạy được.
 - [x] Input `%p %p %p` cho thấy hành vi bất thường ở bản vulnerable.
 - [x] Bản patched in nguyên văn `%p %p %p`.
-- [ ] Chụp ảnh minh họa `FMT-06` sau khi người dùng chạy lại demo trên máy.

@@ -48,4 +48,3 @@ feedback[feedback_len] = '\0';
 - [x] Input ngắn vẫn xử lý bình thường.
 - [x] Input dài không còn gây ASAN report.
 - [x] Chương trình thông báo cắt ngắn feedback an toàn.
-- [ ] Chụp ảnh minh họa `BOF-06` sau khi người dùng chạy lại demo trên máy.

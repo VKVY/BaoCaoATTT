@@ -69,4 +69,4 @@ AI hỗ trợ ở các bước:
 - giải thích tại sao `%p`, `%s`, `%n` nguy hiểm;
 - gợi ý testcase không phá hoại;
 - đề xuất bản vá tối thiểu;
-- hỗ trợ tạo checklist ảnh và log kiểm chứng.
+- hỗ trợ tạo checklist kiểm thử và log kiểm chứng.

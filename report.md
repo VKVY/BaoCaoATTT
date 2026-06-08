@@ -370,7 +370,7 @@ Nhận xét: AI giúp tăng tốc bước đọc hiểu và lập kế hoạch k
 - AI giải thích lỗi theo cách dễ hiểu, phù hợp khi viết báo cáo thực hành.
 - AI gợi ý testcase có kiểm soát, giúp tránh viết payload vượt phạm vi lab.
 - AI hỗ trợ so sánh code vulnerable và patched.
-- AI tạo checklist kiểm thử và checklist ảnh minh họa khá nhanh.
+- AI tạo checklist kiểm thử khá nhanh.
 
 Hạn chế:
 
